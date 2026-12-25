@@ -212,3 +212,9 @@ By the way, the threading library they use is not on GitHub, so I put it there i
 ## Credits
 
 I derived this repo from the excellent work done ealier [here](https://github.com/kiwih/rp2040-vscode-picoprobe-project-c-template)
+
+## Write-ups
+
+I wrote about this on my blog:
+
+- [Long Time No Post! RPi Pico, Zephyr, and Whales (oh my)](https://blog.herlein.com/post/long-time-no-post/)
